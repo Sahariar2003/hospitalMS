@@ -1,52 +1,80 @@
 @extends('layouts.app')
 
 @section('content')
-    <div class="container mt-5 pt-5">
-        <h1 class="text-success p-3 text-center ">{{ env('APP_NAME') }}
-            <span class="card-header">{{ __('Login') }}</span>
-        </h1>
-        <div class="card-body p-5">
-            <div class="row justify-content-center">
-                <div class="col-lg-3"></div>
-                <div class="col-lg-6">
-                    <form method="POST" class="py-3" action="{{ route('login') }}">
+<div class="container">
+    <div class="row justify-content-center min-vh-100 align-items-center">
+        <div class="col-md-5">
+            <div class="card shadow-lg border-0">
+                <div class="card-body p-5">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-hospital fa-3x text-primary mb-3"></i>
+                        <h2 class="card-title">Hospital Login</h2>
+                        <p class="text-muted">Sign in to your account</p>
+                    </div>
+
+                    <form method="POST" action="{{ route('login') }}">
                         @csrf
-                        <div class="form-group">
-                            <label for="email" class="form-label">{{ __('E-Mail') }}</label>
-                            <input type="email" name="email" id="email" class="form-control"
-                                value="{{ old('email') }}" required>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">{{ __('Email Address') }}</label>
+                            <input id="email" type="email" class="form-control @error('email') is-invalid @enderror" name="email" value="{{ old('email') }}" required autocomplete="email" autofocus>
                             @error('email')
-                                <span class="invalid-feedback" role="alert">
-                                    <strong>{{ $message }}</strong>
-                                </span>
+                                <div class="invalid-feedback d-block">
+                                    {{ $message }}
+                                </div>
                             @enderror
                         </div>
-                        <div class="form-group">
+
+                        <div class="mb-3">
                             <label for="password" class="form-label">{{ __('Password') }}</label>
-                            <input id="password" type="password"
-                                class="form-control @error('password') is-invalid @enderror" name="password" required
-                                autocomplete="current-password">
+                            <input id="password" type="password" class="form-control @error('password') is-invalid @enderror" name="password" required autocomplete="current-password">
                             @error('password')
-                                <span class="invalid-feedback" role="alert">
-                                    <strong>{{ $message }}</strong>
-                                </span>
+                                <div class="invalid-feedback d-block">
+                                    {{ $message }}
+                                </div>
                             @enderror
                         </div>
-                        <div class="form-check">
-                            <input class="form-check-input" type="checkbox" value="" id="flexCheckChecked" checked>
-                            <label class="form-check-label" for="flexCheckChecked">
+
+                        <div class="mb-3 form-check">
+                            <input class="form-check-input" type="checkbox" name="remember" id="remember" {{ old('remember') ? 'checked' : '' }}>
+                            <label class="form-check-label" for="remember">
                                 {{ __('Remember Me') }}
                             </label>
-                            <div class="form-group mb-3">
-                                <button type="submit" class="btn btn-primary">
-                                    {{ __('Login') }}
-                                </button>
-                            </div>
-                            <div class="form-group">
-                                <div class="offset-md-4 text-center">
-                                    @if (Route::has('password.request'))
-                                        <a class="btn btn-link" href="{{ route('password.request') }}">
-                                            {{ __('Forgot Your Password?') }}
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                {{ __('Sign In') }}
+                            </button>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            @if (Route::has('password.request'))
+                                <a class="text-decoration-none" href="{{ route('password.request') }}">
+                                    {{ __('Forgot Your Password?') }}
+                                </a>
+                            @endif
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <p class="text-muted">{{ __("Don't have an account?") }} <a href="{{ route('register') }}" class="text-decoration-none fw-bold">{{ __('Register here') }}</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        background-color: #f8f9fa;
+    }
+    .min-vh-100 {
+        min-height: 100vh;
+    }
+</style>
+@endsection
                                         </a>
                                     @endif
                                 </div>

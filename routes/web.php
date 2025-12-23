@@ -23,7 +23,9 @@ Route::get('/app', function () {
 
 Route::view('/services', 'services');
 
-// Route::get('/admin/',[AdminController::class,'index'])->name("admins");
+Route::get('/book_appointment', function () {
+    return redirect()->route('login');
+});
 
 // Route::post('/admin/login',[AdminController::class,'authenticate_admin'])->name("admin_login");
 
@@ -59,11 +61,6 @@ Route::middleware(['auth', 'checksuperadmin'])->group(function () {
         Route::get('/contactedus', App\Http\Livewire\Admins\Contactedus::class)->name('contactedus');
     });
 });
-
-
-
-
-
 
 Auth::routes();
 

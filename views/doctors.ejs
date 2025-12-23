@@ -1,0 +1,41 @@
+<%- include('header') %>
+
+<div class="container py-5">
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <h1 class="mb-3">Our Doctors</h1>
+            <p class="text-muted">Meet our team of experienced medical professionals ready to serve you.</p>
+        </div>
+    </div>
+
+    <% if (doctors && doctors.length > 0) { %>
+        <div class="row">
+            <% doctors.forEach(doctor => { %>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <img src="<%= doctor.profileImage || '/images/default-avatar.jpg' %>" alt="<%= doctor.firstName %>" class="rounded-circle mb-3" style="width: 100px; height: 100px; object-fit: cover;">
+                            <h5 class="card-title"><%= doctor.getFullName() %></h5>
+                            <p class="text-muted"><strong><%= doctor.specialization %></strong></p>
+                            <p class="small text-muted">
+                                <i class="fas fa-briefcase"></i> <%= doctor.experience %> years experience
+                            </p>
+                            <p class="text-primary fw-bold">Rs. <%= doctor.consultationFee %>/- Consultation</p>
+                            <% if (user) { %>
+                                <a href="/doctors/<%= doctor._id %>/book" class="btn btn-primary btn-sm">Book Appointment</a>
+                            <% } else { %>
+                                <a href="/login" class="btn btn-primary btn-sm">Login to Book</a>
+                            <% } %>
+                        </div>
+                    </div>
+                </div>
+            <% }); %>
+        </div>
+    <% } else { %>
+        <div class="alert alert-info">
+            <i class="fas fa-info-circle"></i> No doctors available at the moment.
+        </div>
+    <% } %>
+</div>
+
+<%- include('footer') %>

@@ -6,21 +6,23 @@ use Livewire\Component;
 
 class Dashboard extends Component
 {
+    protected $layout = 'admins.layouts.app';
+
     public function render()
     {
         return view('livewire.admins.dashboard',[
             'employees'=>\App\Models\Employee::count(),
-            'appointments'=>\App\Models\appointment::count(),
-            'birthreports'=>\App\Models\birthreport::count(),
-            'operationreports'=>\App\Models\operationreport::count(),
-            'patients'=>\App\Models\patient::count(),
-            'hods'=>\App\Models\hod::count(),
-            'blocks'=>\App\Models\block::count(),
-            'departments'=>\App\Models\department::count(),
-            'rooms'=>\App\Models\rooms::count(),
-            'beds'=>\App\Models\beds::count(),
-            'subscribers'=>\App\Models\subscriber::count(),
-            'requestedAppointment'=>\App\Models\requestedAppointment::count(),
-        ])->layout('admins.layouts.app');
+            'appointments'=>\App\Models\Appointment::count(),
+            'birthreports'=>\App\Models\BirthReport::count(),
+            'operationreports'=>\App\Models\OperationReport::count(),
+            'patients'=>\App\Models\Patient::count(),
+            'hods'=>\App\Models\Hod::count(),
+            'blocks'=>\App\Models\Block::count(),
+            'departments'=>\App\Models\Department::count(),
+            'rooms'=>\App\Models\Room::count(),
+            'beds'=>\App\Models\Bed::count(),
+            'subscribers'=>\App\Models\Subscriber::count(),
+            'requestedAppointment'=>\App\Models\RequestedAppointment::count(),
+        ]);
     }
 }

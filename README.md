@@ -1,68 +1,53 @@
 # Hospital Management System
 
-![Front End](FrontEnd.png)
+This is a full-stack Hospital Management System built with Node.js, Express, and MongoDB.
 
-## Front End
+## Project Structure
 
-![Front End](FrontEnd.png)
-
-## Back End
-
-![Back End](admin-screenshot.png)
-
-## Database Tables
-
-![Database Tables](Tables_Screenshot.png)
+```
+hospitalMS/
+├── public/
+│   ├── css/
+│   ├── js/
+│   └── images/
+├── views/
+│   ├── index.html
+│   ├── home.html
+│   ├── services.html
+│   ├── doctors.html
+│   ├── login.html
+│   ├── signup.html
+│   ├── about.html
+│   └── contact.html
+├── routes/
+│   ├── web.js
+│   └── api.js
+├── models/
+│   ├── User.js
+│   └── Appointment.js
+├── middleware/
+│   └── auth.js
+├── controllers/
+│   ├── authController.js
+│   └── appController.js
+├── config/
+│   └── database.js
+├── app.js
+├── server.js
+└── package.json
+```
 
 ## Installation
 
-Follow these instructions to set up and run the project locally on your Machine.
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Set up MongoDB connection in `.env`
+4. Run: `npm start`
 
-### Prerequisites
+## Features
 
-- [Git](https://git-scm.com/)
-- [Composer](https://getcomposer.org/)
-- [PHP](https://www.php.net/)
-
-### Installation
-
-1. Clone the repository:
-
-```bash
-   git clone https://github.com/tauseedzaman/hospitalMS.git
-```
- ```bash
-   cd hospitalMS
-```
-
- ```bash
-composer install
-```
- ```bash
-cp .env.example .env
-```
-```bash
-php artisan key:generate
- ```
-```bash
-php artisan storage:link
-```
- ```bash
- php artisan migrate:fresh --seed
-```
- ```bash
- php artisan serve
-```
-
-## Admin Credentials
-Admin: 
-```bash 
-tauseed@test.com
-```
-Password: 
-```bash
-tauseed
-```
-
-## If you like our project please leave a star ❤
-
+- User authentication (Login/Signup)
+- Doctor listings
+- Service information
+- Appointment booking
+- Admin dashboard

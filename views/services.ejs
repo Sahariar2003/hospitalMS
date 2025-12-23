@@ -1,0 +1,26 @@
+<%- include('header') %>
+
+<div class="container py-5">
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <h1 class="mb-3">Our Services</h1>
+            <p class="text-muted">We offer a wide range of healthcare services to meet all your medical needs.</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <% services.forEach(service => { %>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-check-circle text-success"></i> <%= service.name %></h5>
+                        <p class="card-text"><%= service.description %></p>
+                        <a href="/doctors" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        <% }); %>
+    </div>
+</div>
+
+<%- include('footer') %>

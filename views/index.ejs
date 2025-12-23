@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Hospital Management System</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <%- include('header') %>
+
+    <!-- Hero Section -->
+    <div class="hero-section bg-primary text-white py-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-4">Welcome to Hospital Management System</h1>
+            <p class="lead mb-4">Quality Healthcare Services for Everyone</p>
+            <a href="/doctors" class="btn btn-light btn-lg me-2">Book Appointment</a>
+            <a href="/services" class="btn btn-outline-light btn-lg">Learn More</a>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Services</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-stethoscope text-primary" style="font-size: 3rem;"></i>
+                            <h5 class="card-title mt-3">Expert Doctors</h5>
+                            <p class="card-text">Highly qualified and experienced medical professionals.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-hospital text-success" style="font-size: 3rem;"></i>
+                            <h5 class="card-title mt-3">Modern Facilities</h5>
+                            <p class="card-text">State-of-the-art medical equipment and facilities.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="fas fa-clock text-warning" style="font-size: 3rem;"></i>
+                            <h5 class="card-title mt-3">24/7 Support</h5>
+                            <p class="card-text">Round-the-clock medical assistance and support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="mb-4">Ready to Schedule Your Appointment?</h2>
+            <p class="lead mb-4">Get quality healthcare from our experienced team of doctors.</p>
+            <a href="/doctors" class="btn btn-light btn-lg">Book Now</a>
+        </div>
+    </section>
+
+    <%- include('footer') %>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

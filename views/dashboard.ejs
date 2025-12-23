@@ -1,0 +1,114 @@
+<%- include('header') %>
+
+<div class="container py-5">
+    <div class="row">
+        <div class="col-md-3">
+            <div class="list-group">
+                <a href="/dashboard" class="list-group-item list-group-item-action active">
+                    <i class="fas fa-home"></i> Dashboard
+                </a>
+                <a href="/appointments" class="list-group-item list-group-item-action">
+                    <i class="fas fa-calendar"></i> My Appointments
+                </a>
+                <a href="/profile" class="list-group-item list-group-item-action">
+                    <i class="fas fa-user"></i> Profile
+                </a>
+                <a href="/logout" class="list-group-item list-group-item-action text-danger">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-9">
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">Welcome, <%= user.getFullName() %>!</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <div class="card bg-light">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-calendar-check text-primary" style="font-size: 2rem;"></i>
+                                    <h6 class="mt-2">Total Appointments</h6>
+                                    <h3><%= appointments.length %></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="card bg-light">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-clock text-warning" style="font-size: 2rem;"></i>
+                                    <h6 class="mt-2">Pending</h6>
+                                    <h3><%= appointments.filter(a => a.status === 'pending').length %></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="card bg-light">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-check-circle text-success" style="font-size: 2rem;"></i>
+                                    <h6 class="mt-2">Confirmed</h6>
+                                    <h3><%= appointments.filter(a => a.status === 'confirmed').length %></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0">Recent Appointments</h5>
+                </div>
+                <div class="card-body">
+                    <% if (appointments && appointments.length > 0) { %>
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Doctor</th>
+                                        <th>Date</th>
+                                        <th>Time</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <% appointments.slice(0, 5).forEach(appointment => { %>
+                                        <tr>
+                                            <td><%= appointment.doctor.getFullName() %></td>
+                                            <td><%= new Date(appointment.date).toLocaleDateString() %></td>
+                                            <td><%= appointment.time %></td>
+                                            <td>
+                                                <span class="badge bg-<%= appointment.status === 'confirmed' ? 'success' : 'warning' %>">
+                                                    <%= appointment.status %>
+                                                </span>
+                                            </td>
+                                            <td>
+                                                <a href="/appointments/<%= appointment._id %>" class="btn btn-sm btn-info">View</a>
+                                            </td>
+                                        </tr>
+                                    <% }); %>
+                                </tbody>
+                            </table>
+                        </div>
+                        <a href="/appointments" class="btn btn-primary mt-3">View All Appointments</a>
+                    <% } else { %>
+                        <div class="alert alert-info">
+                            <i class="fas fa-info-circle"></i> No appointments yet. <a href="/doctors">Book an appointment now!</a>
+                        </div>
+                    <% } %>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <a href="/doctors" class="btn btn-success btn-lg">
+                    <i class="fas fa-plus"></i> Book New Appointment
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include('footer') %>

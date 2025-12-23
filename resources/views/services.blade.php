@@ -1,174 +1,104 @@
 @extends('layouts.app')
 
 @section('content')
-<div id="service" class="services wow fadeIn">
+
+<!-- Page Header -->
+<section class="hero-section" style="padding: 3rem 0;">
     <div class="container">
-       <div class="row">
-           <div class="col">
-            <center><h1>{{ config('app.name') }} Services</h1><hr>
-            </center>
-           </div>
-          <div class="col-lg-8 col-md-8 col-sm-6 col-xs-12">
-             <div class="inner-services">
-                <div class="col-lg-4 col-md-6 col-sm-6 col-xs-12">
-                   <div class="serv">
-                      <span class="icon-service"><img src="images/service-icon1.png" alt="#" /></span>
-                      <h4>PREMIUM FACILITIES</h4>
-                      <p>Lorem Ipsum is simply dummy text of the printing.</p>
-                   </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6 col-xs-12">
-                   <div class="serv">
-                      <span class="icon-service"><img src="images/service-icon2.png" alt="#" /></span>
-                      <h4>LARGE LABORATORY</h4>
-                      <p>Lorem Ipsum is simply dummy text of the printing.</p>
-                   </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6 col-xs-12">
-                   <div class="serv">
-                      <span class="icon-service"><img src="images/service-icon3.png" alt="#" /></span>
-                      <h4>DETAILED SPECIALIST</h4>
-                      <p>Lorem Ipsum is simply dummy text of the printing.</p>
-                   </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6 col-xs-12">
-                   <div class="serv">
-                      <span class="icon-service"><img src="images/service-icon4.png" alt="#" /></span>
-                      <h4>CHILDREN CARE CENTER</h4>
-                      <p>Lorem Ipsum is simply dummy text of the printing.</p>
-                   </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6 col-xs-12">
-                   <div class="serv">
-                      <span class="icon-service"><img src="images/service-icon5.png" alt="#" /></span>
-                      <h4>FINE INFRASTRUCTURE</h4>
-                      <p>Lorem Ipsum is simply dummy text of the printing.</p>
-                   </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6 col-xs-12">
-                   <div class="serv">
-                      <span class="icon-service"><img src="images/service-icon6.png" alt="#" /></span>
-                      <h4>ANYTIME BLOOD BANK</h4>
-                      <p>Lorem Ipsum is simply dummy text of the printing.</p>
-                   </div>
-                </div>
-             </div>
-          </div>
-          <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
-             <div class="appointment-form">
-                <h3><span>+</span> Book Appointment</h3>
-                <div class="form">
-                   <form action="/">
-                      <fieldset>
-                         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-                            <div class="row">
-                               <div class="form-group">
-                                  <input type="text" id="name" placeholder="Your Name"  />
-                               </div>
-                            </div>
-                         </div>
-                         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-                            <div class="row">
-                               <div class="form-group">
-                                  <input type="email" placeholder="Email Address" id="email" />
-                               </div>
-                            </div>
-                         </div>
-                         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 select-section">
-                            <div class="row">
-                               <div class="form-group">
-                                  <select class="form-control">
-                                     <option>Day</option>
-                                     <option>Sunday</option>
-                                     <option>Monday</option>
-                                  </select>
-                               </div>
-                               <div class="form-group">
-                                  <select class="form-control">
-                                     <option>Time</option>
-                                     <option>AM</option>
-                                     <option>PM</option>
-                                  </select>
-                               </div>
-                            </div>
-                         </div>
-                         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-                            <div class="row">
-                               <div class="form-group">
-                                  <select class="form-control">
-                                     <option>Doctor Name</option>
-                                     <option>Mr.XYZ</option>
-                                     <option>Mr.ABC</option>
-                                  </select>
-                               </div>
-                            </div>
-                         </div>
-                         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-                            <div class="row">
-                               <div class="form-group">
-                                  <textarea rows="4" id="textarea_message" class="form-control" placeholder="Your Message..."></textarea>
-                               </div>
-                            </div>
-                         </div>
-                         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
-                            <div class="row">
-                               <div class="form-group">
-                                  <div class="center"><button type="submit">Submit</button></div>
-                               </div>
-                            </div>
-                         </div>
-                      </fieldset>
-                   </form>
-                </div>
-             </div>
-          </div>
-       </div>
-       <!-- end row -->
-      <hr class="hr1">
-      <div class="row">
-         <div class="col-md-3 col-sm-6 col-xs-12">
-            <div class="service-widget">
-               <div class="post-media wow fadeIn">
-                  <a href="images/clinic_01.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="flaticon-unlink"></i></a>
-                  <img src="images/clinic_01.jpg" alt="" class="img-responsive">
-               </div>
-               <h3>Digital Control Center</h3>
-            </div>
-            <!-- end service -->
-         </div>
-         <div class="col-md-3 col-sm-6 col-xs-12">
-            <div class="service-widget">
-               <div class="post-media wow fadeIn">
-                  <a href="images/clinic_02.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="flaticon-unlink"></i></a>
-                  <img src="images/clinic_02.jpg" alt="" class="img-responsive">
-               </div>
-               <h3>Hygienic Operating Room</h3>
-            </div>
-            <!-- end service -->
-         </div>
-         <div class="col-md-3 col-sm-6 col-xs-12">
-            <div class="service-widget">
-               <div class="post-media wow fadeIn">
-                  <a href="images/clinic_03.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="flaticon-unlink"></i></a>
-                  <img src="images/clinic_03.jpg" alt="" class="img-responsive">
-               </div>
-               <h3>Specialist Physicians</h3>
-            </div>
-            <!-- end service -->
-         </div>
-         <div class="col-md-3 col-sm-6 col-xs-12">
-            <div class="service-widget">
-               <div class="post-media wow fadeIn">
-                  <a href="images/clinic_01.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="flaticon-unlink"></i></a>
-                  <img src="images/clinic_01.jpg" alt="" class="img-responsive">
-               </div>
-               <h3>Digital Control Center</h3>
-            </div>
-            <!-- end service -->
-         </div>
-      </div>
-      <!-- end row -->
+        <div class="text-center">
+            <h1 class="mb-3">Our Services</h1>
+            <p class="lead">Comprehensive healthcare solutions and specialized medical services</p>
+        </div>
     </div>
- </div>
+</section>
+
+<!-- Services Section -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-heartbeat fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Cardiology</h5>
+                        <p class="card-text">Advanced heart care and cardiovascular services with state-of-the-art diagnostic equipment.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-brain fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Neurology</h5>
+                        <p class="card-text">Specialized treatment for neurological conditions with expert neurologists and modern equipment.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-bone fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Orthopedics</h5>
+                        <p class="card-text">Complete orthopedic care for bone, joint and muscle conditions with latest surgical techniques.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-tooth fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Dentistry</h5>
+                        <p class="card-text">Professional dental services for preventive care, cosmetic treatments and emergency procedures.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-baby fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Pediatrics</h5>
+                        <p class="card-text">Specialized healthcare for infants, children and adolescents with compassionate care.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-stethoscope fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">General Practice</h5>
+                        <p class="card-text">Comprehensive general medical services for primary care and health management.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-x-ray fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Radiology</h5>
+                        <p class="card-text">Advanced imaging services including X-ray, CT scans and ultrasound diagnostics.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-flask fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Laboratory</h5>
+                        <p class="card-text">Comprehensive laboratory testing with quick and accurate results for patient care.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); color: white;">
+    <div class="container text-center">
+        <h2 class="mb-4" style="color: white;">Schedule Your Appointment Today</h2>
+        <p class="lead mb-4">Get expert medical care from our specialized physicians</p>
+        <a href="{{ url('book_appointment') }}" class="btn btn-light">Book Appointment</a>
+    </div>
+</section>
 
 @endsection

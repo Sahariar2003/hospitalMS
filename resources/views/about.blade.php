@@ -1,35 +1,107 @@
 @extends('layouts.app')
 
 @section('content')
-<div id="about" class="section  wow fadeIn">
-    <div class="container">
-      <div class="heading">
-         <span class="icon-logo"><img src="images/icon-logo.png" alt="#"></span>
-         <h2>The Specialist Clinic</h2>
-      </div>
-      <!-- end title -->
-      <div class="row">
-         <div class="col-md-6">
-            <div class="message-box">
-               <h4>What We Do</h4>
-               <h2>Clinic Service</h2>
-               <p class="lead">Quisque eget nisl id nulla sagittis auctor quis id. Aliquam quis vehicula enim, non aliquam risus. Sed a tellus quis mi rhoncus dignissim.</p>
-               <p> Integer rutrum ligula eu dignissim laoreet. Pellentesque venenatis nibh sed tellus faucibus bibendum. Sed fermentum est vitae rhoncus molestie. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Lorem ipsum dolor sit amet consectetur adipisicing elit. Est labore sapiente, tempore ducimus optio provident dolorem minima odio similique autem culpa quos ex neque ea laborum officia assumenda pariatur ipsam aspernatur suscipit distinctio quibusdam aliquam blanditiis! Blanditiis quaerat tenetur, corporis consequuntur temporibus facilis optio explicabo harum beatae fugit quasi nostrum ipsum aliquid molestiae expedita laudantium ullam sequi neque non iusto modi veritatis? Id, dolorum et! Eligendi, ullam aperiam enim voluptates tenetur modi quasi mollitia repellat hic maxime id, ex quia veniam reiciendis sed praesentium rem delectus libero? Blanditiis totam quos iure molestiae nulla nostrum, eligendi nisi, magnam repellat minima nobis consectetur atque quis magni cum odio omnis porro sequi ducimus beatae consequatur eos culpa voluptate? Aut maxime tempore eius, vitae asperiores possimus repellendus atque suscipit incidunt. Atque animi tempora voluptas, beatae doloribus rerum mollitia dicta? Delectus commodi maxime cum consequatur voluptate nostrum autem, doloribus rem, id minus tempore at magni ad, aut repellendus. Obcaecati odit quo, repellendus, eos excepturi tenetur atque quisquam quae libero aut enim, nam cum sit accusantium ratione facere impedit voluptas nulla quibusdam? Corrupti est debitis aut, at suscipit ducimus ipsum assumenda aliquam dolore minus nam optio deserunt nesciunt autem enim soluta amet tenetur alias officiis inventore, temporibus in distinctio! Est impedit sequi dolore itaque accusantium assumenda quos asperiores nisi voluptas. Libero excepturi sequi corporis ipsum magni? Id, dolorem quibusdam minus consequatur ex accusantium veritatis assumenda fugiat pariatur ad neque magnam a incidunt, quo maiores asperiores tenetur soluta ipsam animi suscipit rem dicta sapiente numquam. Nulla, earum maiores saepe non, in officia blanditiis cum voluptatum voluptatibus ullam possimus consectetur qui libero delectus explicabo aperiam! Iste asperiores repudiandae esse nobis eaque nostrum modi magnam nesciunt, laborum rem id illum doloremque, temporibus similique minus maxime amet quam placeat dolore aut cupiditate. Ratione eos veniam inventore alias neque animi itaque? </p>
-            </div>
-            <!-- end messagebox -->
-         </div>
-         <!-- end col -->
-         <div class="col-md-6">
-            <div class="post-media wow fadeIn">
-               <img src="images/about_03.jpg" alt="" class="img-responsive">
-               <a href="http://www.youtube.com/watch?v=nrJtHemSPW4" data-rel="prettyPhoto[gal]" class="playbutton"><i class="flaticon-play-button"></i></a>
-            </div>
-            <!-- end media -->
-         </div>
-         <!-- end col -->
-      </div>
 
-   </div>
-   <!-- end container -->
-</div>
+<!-- Page Header -->
+<section class="hero-section" style="padding: 3rem 0;">
+    <div class="container">
+        <div class="text-center">
+            <h1 class="mb-3">About Our Hospital</h1>
+            <p class="lead">Leading healthcare provider committed to excellence</p>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4">
+                <h2 class="mb-4">Who We Are</h2>
+                <p class="mb-3">Our hospital is a leading healthcare institution dedicated to providing high-quality medical services to our community. With state-of-the-art facilities and a team of experienced healthcare professionals, we strive to deliver excellent patient care.</p>
+                <p class="mb-3">We are committed to advancing medical science and improving patient outcomes through continuous innovation and professional excellence. Our mission is to provide accessible, affordable, and high-quality healthcare services to all segments of society.</p>
+                <p>With modern infrastructure, experienced doctors, and compassionate nursing staff, we are equipped to handle a wide range of medical conditions and emergencies.</p>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <div class="card">
+                    <div class="card-body">
+                        <i class="fas fa-hospital fa-5x text-primary mb-3"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mission & Vision -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-bullseye fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Our Mission</h5>
+                        <p class="card-text">To provide accessible and affordable healthcare services of the highest quality, improving the health and wellbeing of our patients and community.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-eye fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Our Vision</h5>
+                        <p class="card-text">To be a leading healthcare provider recognized for excellence, innovation, and patient-centered care, serving our community with dedication and compassion.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Core Values -->
+<section class="section">
+    <div class="container">
+        <h2 class="text-center mb-5">Our Core Values</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="fas fa-heart fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Compassion</h5>
+                        <p class="card-text">We treat every patient with empathy, respect, and dignity, understanding their medical and emotional needs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="fas fa-certificate fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Excellence</h5>
+                        <p class="card-text">We maintain the highest standards of medical practice and continuously improve our services and facilities.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="fas fa-handshake fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Integrity</h5>
+                        <p class="card-text">We operate with transparency and honesty, prioritizing patient welfare and maintaining ethical standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); color: white;">
+    <div class="container text-center">
+        <h2 class="mb-4" style="color: white;">Experience Our Excellence</h2>
+        <p class="lead mb-4">Visit our hospital and discover our commitment to your health</p>
+        <a href="{{ url('contact') }}" class="btn btn-light">Contact Us Today</a>
+    </div>
+</section>
+
 @endsection
